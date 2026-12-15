@@ -1,0 +1,22 @@
+name: backtest
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance pandas numpy
+      - run: python backtest.py
+      - name: Commit results
+        run: |
+          git config user.name "backtest-bot"
+          git config user.email "backtest-bot@users.noreply.github.com"
+          git add results
+          git commit -m "Backtest results $(date -u +%Y-%m-%dT%H:%MZ)" || echo "no changes"
+          git push
