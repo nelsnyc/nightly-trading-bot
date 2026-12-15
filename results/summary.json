@@ -1,0 +1,885 @@
+{
+  "generated": "2026-12-15T04:23:25+00:00",
+  "start": "2019-01-01",
+  "missing_data": [],
+  "every_signal": {
+    "ETF (unlevered)": {
+      "trades": 78,
+      "win_rate": 0.603,
+      "avg_r": 0.655,
+      "median_r": 0.65,
+      "total_r": 51.12,
+      "total_pnl": 4982.19,
+      "profit_factor": 3.15,
+      "hit_t1_rate": 0.321,
+      "avg_days": 16.6,
+      "best_r": 8.84,
+      "worst_r": -1.97,
+      "max_drawdown": 727.95,
+      "signals": 92,
+      "fill_rate": 0.848
+    },
+    "ETF (levered)": {
+      "trades": 29,
+      "win_rate": 0.483,
+      "avg_r": 0.377,
+      "median_r": -0.27,
+      "total_r": 10.93,
+      "total_pnl": 1097.26,
+      "profit_factor": 1.68,
+      "hit_t1_rate": 0.379,
+      "avg_days": 13.4,
+      "best_r": 5.2,
+      "worst_r": -1.56,
+      "max_drawdown": 532.99,
+      "signals": 33,
+      "fill_rate": 0.879
+    },
+    "Stock (baseline)": {
+      "trades": 117,
+      "win_rate": 0.538,
+      "avg_r": 0.432,
+      "median_r": 0.16,
+      "total_r": 50.55,
+      "total_pnl": 4764.17,
+      "profit_factor": 1.93,
+      "hit_t1_rate": 0.231,
+      "avg_days": 14.7,
+      "best_r": 10.83,
+      "worst_r": -1.83,
+      "max_drawdown": 709.43,
+      "signals": 141,
+      "fill_rate": 0.837
+    }
+  },
+  "capped_3_at_a_time": {
+    "ETF (unlevered)": {
+      "trades": 68,
+      "win_rate": 0.603,
+      "avg_r": 0.711,
+      "median_r": 0.761,
+      "total_r": 48.37,
+      "total_pnl": 4709.44,
+      "profit_factor": 3.2,
+      "hit_t1_rate": 0.338,
+      "avg_days": 16.8,
+      "best_r": 8.84,
+      "worst_r": -1.97,
+      "max_drawdown": 625.21
+    },
+    "ETF (levered)": {
+      "trades": 25,
+      "win_rate": 0.52,
+      "avg_r": 0.569,
+      "median_r": 0.265,
+      "total_r": 14.22,
+      "total_pnl": 1420.34,
+      "profit_factor": 2.19,
+      "hit_t1_rate": 0.4,
+      "avg_days": 14.2,
+      "best_r": 5.2,
+      "worst_r": -1.49,
+      "max_drawdown": 321.78
+    },
+    "Stock (baseline)": {
+      "trades": 99,
+      "win_rate": 0.535,
+      "avg_r": 0.485,
+      "median_r": 0.217,
+      "total_r": 48.01,
+      "total_pnl": 4464.89,
+      "profit_factor": 2.01,
+      "hit_t1_rate": 0.253,
+      "avg_days": 14.8,
+      "best_r": 10.83,
+      "worst_r": -1.83,
+      "max_drawdown": 494.75
+    },
+    "All ETFs combined": {
+      "trades": 84,
+      "win_rate": 0.571,
+      "avg_r": 0.602,
+      "median_r": 0.57,
+      "total_r": 50.58,
+      "total_pnl": 4934.84,
+      "profit_factor": 2.65,
+      "hit_t1_rate": 0.345,
+      "avg_days": 16.1,
+      "best_r": 5.2,
+      "worst_r": -1.97,
+      "max_drawdown": 851.54
+    }
+  },
+  "by_year": {
+    "ETF (unlevered)": {
+      "2020": {
+        "trades": 15,
+        "win_rate": 0.733,
+        "avg_r": 1.301,
+        "median_r": 0.923,
+        "total_r": 19.51,
+        "total_pnl": 1944.8,
+        "profit_factor": 10.5,
+        "hit_t1_rate": 0.4,
+        "avg_days": 19.7,
+        "best_r": 8.84,
+        "worst_r": -1.11,
+        "max_drawdown": 157.85
+      },
+      "2021": {
+        "trades": 12,
+        "win_rate": 0.5,
+        "avg_r": 0.391,
+        "median_r": 0.353,
+        "total_r": 4.69,
+        "total_pnl": 461.71,
+        "profit_factor": 1.99,
+        "hit_t1_rate": 0.333,
+        "avg_days": 15.2,
+        "best_r": 2.28,
+        "worst_r": -1.06,
+        "max_drawdown": 211.03
+      },
+      "2022": {
+        "trades": 7,
+        "win_rate": 0.714,
+        "avg_r": 0.502,
+        "median_r": 0.59,
+        "total_r": 3.52,
+        "total_pnl": 350.13,
+        "profit_factor": 2.54,
+        "hit_t1_rate": 0.286,
+        "avg_days": 16.3,
+        "best_r": 3.02,
+        "worst_r": -1.31,
+        "max_drawdown": 207.88
+      },
+      "2023": {
+        "trades": 7,
+        "win_rate": 0.571,
+        "avg_r": 0.438,
+        "median_r": 0.468,
+        "total_r": 3.07,
+        "total_pnl": 304.53,
+        "profit_factor": 2.14,
+        "hit_t1_rate": 0.286,
+        "avg_days": 17.0,
+        "best_r": 2.77,
+        "worst_r": -1.45,
+        "max_drawdown": 266.43
+      },
+      "2024": {
+        "trades": 16,
+        "win_rate": 0.438,
+        "avg_r": 0.007,
+        "median_r": -0.312,
+        "total_r": 0.11,
+        "total_pnl": 17.14,
+        "profit_factor": 1.02,
+        "hit_t1_rate": 0.25,
+        "avg_days": 13.9,
+        "best_r": 2.52,
+        "worst_r": -1.97,
+        "max_drawdown": 637.91
+      },
+      "2025": {
+        "trades": 8,
+        "win_rate": 0.625,
+        "avg_r": 0.561,
+        "median_r": 0.557,
+        "total_r": 4.49,
+        "total_pnl": 457.73,
+        "profit_factor": 3.42,
+        "hit_t1_rate": 0.125,
+        "avg_days": 13.8,
+        "best_r": 2.17,
+        "worst_r": -1.0,
+        "max_drawdown": 99.2
+      },
+      "2026": {
+        "trades": 13,
+        "win_rate": 0.692,
+        "avg_r": 1.21,
+        "median_r": 1.232,
+        "total_r": 15.73,
+        "total_pnl": 1446.15,
+        "profit_factor": 11.07,
+        "hit_t1_rate": 0.462,
+        "avg_days": 19.1,
+        "best_r": 3.18,
+        "worst_r": -1.0,
+        "max_drawdown": 95.81
+      }
+    },
+    "ETF (levered)": {
+      "2020": {
+        "trades": 3,
+        "win_rate": 0.667,
+        "avg_r": 0.491,
+        "median_r": 0.265,
+        "total_r": 1.47,
+        "total_pnl": 146.33,
+        "profit_factor": 2.0,
+        "hit_t1_rate": 0.333,
+        "avg_days": 15.3,
+        "best_r": 2.7,
+        "worst_r": -1.49,
+        "max_drawdown": 145.61
+      },
+      "2021": {
+        "trades": 5,
+        "win_rate": 0.2,
+        "avg_r": -0.155,
+        "median_r": -1.0,
+        "total_r": -0.77,
+        "total_pnl": -73.39,
+        "profit_factor": 0.77,
+        "hit_t1_rate": 0.2,
+        "avg_days": 12.0,
+        "best_r": 2.5,
+        "worst_r": -1.0,
+        "max_drawdown": 321.78
+      },
+      "2022": {
+        "trades": 2,
+        "win_rate": 1.0,
+        "avg_r": 1.72,
+        "median_r": 1.72,
+        "total_r": 3.44,
+        "total_pnl": 337.71,
+        "profit_factor": null,
+        "hit_t1_rate": 0.5,
+        "avg_days": 15.0,
+        "best_r": 2.21,
+        "worst_r": 1.23,
+        "max_drawdown": 0.0
+      },
+      "2023": {
+        "trades": 2,
+        "win_rate": 1.0,
+        "avg_r": 3.418,
+        "median_r": 3.418,
+        "total_r": 6.84,
+        "total_pnl": 681.17,
+        "profit_factor": null,
+        "hit_t1_rate": 1.0,
+        "avg_days": 26.5,
+        "best_r": 5.2,
+        "worst_r": 1.63,
+        "max_drawdown": 0.0
+      },
+      "2024": {
+        "trades": 12,
+        "win_rate": 0.417,
+        "avg_r": -0.302,
+        "median_r": -1.0,
+        "total_r": -3.62,
+        "total_pnl": -340.74,
+        "profit_factor": 0.57,
+        "hit_t1_rate": 0.333,
+        "avg_days": 9.1,
+        "best_r": 1.41,
+        "worst_r": -1.56,
+        "max_drawdown": 391.66
+      },
+      "2025": {
+        "trades": 3,
+        "win_rate": 0.333,
+        "avg_r": 0.817,
+        "median_r": -1.0,
+        "total_r": 2.45,
+        "total_pnl": 234.4,
+        "profit_factor": 1.97,
+        "hit_t1_rate": 0.333,
+        "avg_days": 20.7,
+        "best_r": 4.9,
+        "worst_r": -1.45,
+        "max_drawdown": 141.33
+      },
+      "2026": {
+        "trades": 2,
+        "win_rate": 0.5,
+        "avg_r": 0.562,
+        "median_r": 0.562,
+        "total_r": 1.12,
+        "total_pnl": 111.78,
+        "profit_factor": 2.16,
+        "hit_t1_rate": 0.5,
+        "avg_days": 14.5,
+        "best_r": 2.12,
+        "worst_r": -1.0,
+        "max_drawdown": 96.33
+      }
+    },
+    "Stock (baseline)": {
+      "2020": {
+        "trades": 9,
+        "win_rate": 0.556,
+        "avg_r": 0.143,
+        "median_r": 0.217,
+        "total_r": 1.29,
+        "total_pnl": 131.32,
+        "profit_factor": 1.38,
+        "hit_t1_rate": 0.222,
+        "avg_days": 13.4,
+        "best_r": 2.69,
+        "worst_r": -1.3,
+        "max_drawdown": 298.46
+      },
+      "2021": {
+        "trades": 33,
+        "win_rate": 0.576,
+        "avg_r": 0.421,
+        "median_r": 0.546,
+        "total_r": 13.89,
+        "total_pnl": 1315.19,
+        "profit_factor": 2.1,
+        "hit_t1_rate": 0.212,
+        "avg_days": 14.8,
+        "best_r": 3.27,
+        "worst_r": -1.48,
+        "max_drawdown": 230.85
+      },
+      "2022": {
+        "trades": 7,
+        "win_rate": 0.429,
+        "avg_r": 0.453,
+        "median_r": -1.0,
+        "total_r": 3.17,
+        "total_pnl": 338.38,
+        "profit_factor": 1.87,
+        "hit_t1_rate": 0.429,
+        "avg_days": 17.0,
+        "best_r": 3.75,
+        "worst_r": -1.15,
+        "max_drawdown": 299.79
+      },
+      "2023": {
+        "trades": 15,
+        "win_rate": 0.533,
+        "avg_r": -0.031,
+        "median_r": 0.353,
+        "total_r": -0.46,
+        "total_pnl": -38.95,
+        "profit_factor": 0.95,
+        "hit_t1_rate": 0.067,
+        "avg_days": 12.2,
+        "best_r": 1.55,
+        "worst_r": -1.6,
+        "max_drawdown": 360.55
+      },
+      "2024": {
+        "trades": 17,
+        "win_rate": 0.529,
+        "avg_r": 0.395,
+        "median_r": 0.063,
+        "total_r": 6.71,
+        "total_pnl": 566.01,
+        "profit_factor": 1.77,
+        "hit_t1_rate": 0.294,
+        "avg_days": 14.4,
+        "best_r": 3.09,
+        "worst_r": -1.07,
+        "max_drawdown": 300.57
+      },
+      "2025": {
+        "trades": 9,
+        "win_rate": 0.444,
+        "avg_r": -0.083,
+        "median_r": -1.0,
+        "total_r": -0.74,
+        "total_pnl": -109.92,
+        "profit_factor": 0.77,
+        "hit_t1_rate": 0.111,
+        "avg_days": 9.8,
+        "best_r": 1.38,
+        "worst_r": -1.0,
+        "max_drawdown": 388.66
+      },
+      "2026": {
+        "trades": 27,
+        "win_rate": 0.556,
+        "avg_r": 0.989,
+        "median_r": 0.093,
+        "total_r": 26.7,
+        "total_pnl": 2562.14,
+        "profit_factor": 3.06,
+        "hit_t1_rate": 0.296,
+        "avg_days": 17.6,
+        "best_r": 10.83,
+        "worst_r": -1.83,
+        "max_drawdown": 709.43
+      }
+    }
+  },
+  "exit_reasons": {
+    "ETF (unlevered)": {
+      "15-day no progress": 35,
+      "breakeven stop": 4,
+      "stop": 14,
+      "trail (close < 20-day)": 20,
+      "stop (gap)": 4,
+      "breakeven stop (gap)": 1
+    },
+    "ETF (levered)": {
+      "trail (close < 20-day)": 8,
+      "stop": 12,
+      "stop (gap)": 2,
+      "breakeven stop": 3,
+      "15-day no progress": 4
+    },
+    "Stock (baseline)": {
+      "trail (close < 20-day)": 23,
+      "15-day no progress": 45,
+      "stop": 37,
+      "stop (gap)": 8,
+      "breakeven stop": 4
+    }
+  },
+  "per_ticker": {
+    "SPY": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": -0.17,
+      "wins": "0"
+    },
+    "QQQ": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 0.92,
+      "wins": "1"
+    },
+    "IWM": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": -1.63,
+      "wins": "1"
+    },
+    "DIA": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": -0.61,
+      "wins": "2"
+    },
+    "XLK": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": -0.52,
+      "wins": "0"
+    },
+    "XLF": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": 2.57,
+      "wins": "3"
+    },
+    "XLE": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": 5.3,
+      "wins": "2"
+    },
+    "XLV": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": 1.68,
+      "wins": "2"
+    },
+    "XLI": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": 0.77,
+      "wins": "1"
+    },
+    "XLY": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": 2.51,
+      "wins": "2"
+    },
+    "XLP": {
+      "group": "ETF (unlevered)",
+      "trades": 5,
+      "total_r": 0.6,
+      "wins": "2"
+    },
+    "XLU": {
+      "group": "ETF (unlevered)",
+      "trades": 7,
+      "total_r": 4.71,
+      "wins": "5"
+    },
+    "XLB": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": 2.72,
+      "wins": "2"
+    },
+    "XLC": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 1.94,
+      "wins": "1"
+    },
+    "XLRE": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": -0.11,
+      "wins": "1"
+    },
+    "SMH": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": 2.39,
+      "wins": "2"
+    },
+    "XBI": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": 0.36,
+      "wins": "1"
+    },
+    "IBB": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": 3.32,
+      "wins": "2"
+    },
+    "KRE": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": -0.06,
+      "wins": "1"
+    },
+    "GDX": {
+      "group": "ETF (unlevered)",
+      "trades": 4,
+      "total_r": 2.26,
+      "wins": "3"
+    },
+    "XOP": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 1.58,
+      "wins": "1"
+    },
+    "XHB": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": 0.39,
+      "wins": "1"
+    },
+    "ITB": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 1.59,
+      "wins": "1"
+    },
+    "ARKK": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": -0.13,
+      "wins": "0"
+    },
+    "KWEB": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 0.76,
+      "wins": "1"
+    },
+    "GLD": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": 4.64,
+      "wins": "3"
+    },
+    "SLV": {
+      "group": "ETF (unlevered)",
+      "trades": 1,
+      "total_r": 2.16,
+      "wins": "1"
+    },
+    "TLT": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": 9.06,
+      "wins": "2"
+    },
+    "CIBR": {
+      "group": "ETF (unlevered)",
+      "trades": 2,
+      "total_r": -0.96,
+      "wins": "0"
+    },
+    "IYZ": {
+      "group": "ETF (unlevered)",
+      "trades": 3,
+      "total_r": 3.06,
+      "wins": "3"
+    },
+    "UDOW": {
+      "group": "ETF (levered)",
+      "trades": 1,
+      "total_r": 1.41,
+      "wins": "1"
+    },
+    "TNA": {
+      "group": "ETF (levered)",
+      "trades": 4,
+      "total_r": -4.62,
+      "wins": "0"
+    },
+    "URTY": {
+      "group": "ETF (levered)",
+      "trades": 4,
+      "total_r": -2.52,
+      "wins": "1"
+    },
+    "UWM": {
+      "group": "ETF (levered)",
+      "trades": 2,
+      "total_r": -0.68,
+      "wins": "1"
+    },
+    "USD": {
+      "group": "ETF (levered)",
+      "trades": 3,
+      "total_r": 2.75,
+      "wins": "1"
+    },
+    "FAS": {
+      "group": "ETF (levered)",
+      "trades": 2,
+      "total_r": 0.69,
+      "wins": "1"
+    },
+    "LABU": {
+      "group": "ETF (levered)",
+      "trades": 1,
+      "total_r": -1.0,
+      "wins": "0"
+    },
+    "CURE": {
+      "group": "ETF (levered)",
+      "trades": 2,
+      "total_r": 1.12,
+      "wins": "1"
+    },
+    "NUGT": {
+      "group": "ETF (levered)",
+      "trades": 1,
+      "total_r": 4.9,
+      "wins": "1"
+    },
+    "GUSH": {
+      "group": "ETF (levered)",
+      "trades": 1,
+      "total_r": 2.21,
+      "wins": "1"
+    },
+    "ERX": {
+      "group": "ETF (levered)",
+      "trades": 2,
+      "total_r": 3.73,
+      "wins": "2"
+    },
+    "DFEN": {
+      "group": "ETF (levered)",
+      "trades": 3,
+      "total_r": 0.08,
+      "wins": "2"
+    },
+    "NAIL": {
+      "group": "ETF (levered)",
+      "trades": 2,
+      "total_r": 4.33,
+      "wins": "2"
+    },
+    "TMF": {
+      "group": "ETF (levered)",
+      "trades": 1,
+      "total_r": -1.49,
+      "wins": "0"
+    },
+    "AAPL": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": 3.85,
+      "wins": "2"
+    },
+    "MSFT": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": -0.52,
+      "wins": "1"
+    },
+    "AMZN": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": 2.31,
+      "wins": "4"
+    },
+    "GOOGL": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": -0.6,
+      "wins": "1"
+    },
+    "META": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": 1.91,
+      "wins": "2"
+    },
+    "JPM": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": 1.93,
+      "wins": "3"
+    },
+    "V": {
+      "group": "Stock (baseline)",
+      "trades": 7,
+      "total_r": -3.45,
+      "wins": "2"
+    },
+    "UNH": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": 0.66,
+      "wins": "3"
+    },
+    "HD": {
+      "group": "Stock (baseline)",
+      "trades": 4,
+      "total_r": -0.28,
+      "wins": "3"
+    },
+    "PG": {
+      "group": "Stock (baseline)",
+      "trades": 5,
+      "total_r": 4.07,
+      "wins": "4"
+    },
+    "KO": {
+      "group": "Stock (baseline)",
+      "trades": 7,
+      "total_r": 8.04,
+      "wins": "5"
+    },
+    "XOM": {
+      "group": "Stock (baseline)",
+      "trades": 4,
+      "total_r": 3.69,
+      "wins": "2"
+    },
+    "CVX": {
+      "group": "Stock (baseline)",
+      "trades": 4,
+      "total_r": 13.05,
+      "wins": "3"
+    },
+    "LLY": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": 0.44,
+      "wins": "2"
+    },
+    "MRK": {
+      "group": "Stock (baseline)",
+      "trades": 4,
+      "total_r": 2.78,
+      "wins": "3"
+    },
+    "ABBV": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": -1.38,
+      "wins": "1"
+    },
+    "COST": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": 7.52,
+      "wins": "5"
+    },
+    "WMT": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": -1.87,
+      "wins": "3"
+    },
+    "DIS": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": 1.63,
+      "wins": "1"
+    },
+    "NKE": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": 3.64,
+      "wins": "2"
+    },
+    "CAT": {
+      "group": "Stock (baseline)",
+      "trades": 4,
+      "total_r": -1.04,
+      "wins": "2"
+    },
+    "DE": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": 0.38,
+      "wins": "1"
+    },
+    "GS": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": -2.55,
+      "wins": "0"
+    },
+    "BA": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": -3.32,
+      "wins": "0"
+    },
+    "AMD": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": 10.2,
+      "wins": "3"
+    },
+    "ORCL": {
+      "group": "Stock (baseline)",
+      "trades": 5,
+      "total_r": -1.19,
+      "wins": "2"
+    },
+    "INTC": {
+      "group": "Stock (baseline)",
+      "trades": 2,
+      "total_r": 5.99,
+      "wins": "1"
+    },
+    "ARMK": {
+      "group": "Stock (baseline)",
+      "trades": 1,
+      "total_r": -1.0,
+      "wins": "0"
+    },
+    "MGA": {
+      "group": "Stock (baseline)",
+      "trades": 3,
+      "total_r": -3.0,
+      "wins": "0"
+    },
+    "NEE": {
+      "group": "Stock (baseline)",
+      "trades": 6,
+      "total_r": -1.37,
+      "wins": "2"
+    }
+  }
+}
