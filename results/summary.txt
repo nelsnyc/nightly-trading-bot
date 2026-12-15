@@ -1,0 +1,12 @@
+Tickers tested: 30   Trades: 794   
+Win rate:        45.1%
+Avg win:         $88.47   (0.88R)
+Avg loss:        $-45.65   (-0.46R)
+Expectancy:      $14.82 per trade   (0.15R)
+Profit factor:   1.59
+Total P&L:       $11768.70
+Max drawdown:    $-1623.72   (sequential, all tickers pooled)
+Avg hold:        24.2 trading days
+Exit reasons:    time=351, <200=287, 20<50=90, stop=66
+
+Note: tickers are today's large caps (survivorship bias) and costs/slippage are ignored.
